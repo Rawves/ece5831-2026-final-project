@@ -7,10 +7,10 @@
 
 | Item | Link |
 |---|---|
-| Google Drive folder | [ece5831-2026-final-project](https://drive.google.com/drive/u/0/folders/1YViKfo5X6GJ9Ot9ZJ_z5-tP-IIAf7Lp_) |
-| Presentation slides | [ECE5831_Final_Presentation_Slides.pptx](https://drive.google.com/file/d/1MZCnjlwplck2n30d6nx_NzYk-P0BcQsZ/view?usp=drive_link) |
-| Final report (IEEE format) | [ECE5831_Final_Report.pdf](https://drive.google.com/drive/u/0/folders/1YViKfo5X6GJ9Ot9ZJ_z5-tP-IIAf7Lp_) |
-| Dataset | [ECE5831_Dataset_Information.pdf](https://drive.google.com/drive/u/0/folders/1YViKfo5X6GJ9Ot9ZJ_z5-tP-IIAf7Lp_) |
+| Google Drive folder | [ece5831-2026-final-project](https://drive.google.com/drive/folders/1YViKfo5X6GJ9Ot9ZJ_z5-tP-IIAf7Lp_) |
+| Presentation slides | [ECE5831_Final_Presentation_Slides.pptx](https://drive.google.com/file/d/1MZCnjlwplck2n30d6nx_NzYk-P0BcQsZ/view) (Drive `presentation/`) · [repo copy](presentation/ECE5831_Final_Presentation.pptx) |
+| Final report (IEEE format) | [ECE5831_Final_Report.pdf](https://drive.google.com/file/d/1cmUe2EdStveZyH_RuZqpYSY18BttJwh2/view) (Drive `report/`) · [repo copy](report/ECE5831_Final_Report.pdf) |
+| Dataset | [ECE5831_Dataset_Information.pdf](https://drive.google.com/file/d/11AT1MItynhbv4yuzODnw3DXDqZgCOj0p/view) (Drive `dataset/`) · [ASVspoof 2019 LA](https://datashare.ed.ac.uk/handle/10283/3336) · [In-the-Wild](https://deepfake-total.com/in_the_wild) · [`dataset/README.md`](dataset/README.md) |
 | Demo video | none |
 | How to run | [`final-project.ipynb`](final-project.ipynb) |
 
