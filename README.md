@@ -1,7 +1,7 @@
 # Why Deepfake Detectors Fail on Phone Calls
 ### A study of ECAPA-TDNN under telephone-channel audio — ECE 5831 Final Project, Fall 2026
 
-**Team:** Sathwik Kolli · Naveen Arul · Sashi Kiran Manupati — University of Michigan-Dearborn
+**Team:** Sathwik Kolli · Naveen Arul · SashiKiran Manupati — University of Michigan-Dearborn
 
 ## Links
 
