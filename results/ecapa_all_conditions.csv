@@ -1,0 +1,17 @@
+test set,model,condition,EER %,95% CI,minDCF,AUC
+ASVspoof 2019,Trained on clean audio,RAW,12.31,"[11.90, 12.78]",0.254,0.941
+ASVspoof 2019,Trained on clean audio,P0,12.54,"[12.10, 12.95]",0.262,0.939
+ASVspoof 2019,Trained on clean audio,B1,16.62,"[16.04, 17.07]",0.376,0.908
+ASVspoof 2019,Trained on clean audio,C1,16.59,"[16.07, 17.14]",0.37,0.907
+ASVspoof 2019,Trained on phone audio,RAW,13.97,"[13.43, 14.45]",0.328,0.928
+ASVspoof 2019,Trained on phone audio,P0,13.83,"[13.35, 14.45]",0.331,0.928
+ASVspoof 2019,Trained on phone audio,B1,13.32,"[12.68, 13.94]",0.331,0.937
+ASVspoof 2019,Trained on phone audio,C1,11.02,"[10.47, 11.53]",0.269,0.955
+In-the-Wild,Trained on clean audio,RAW,43.22,"[42.29, 44.17]",1.0,0.596
+In-the-Wild,Trained on clean audio,P0,42.63,"[41.69, 43.47]",1.0,0.607
+In-the-Wild,Trained on clean audio,B1,63.05,"[62.22, 63.98]",1.0,0.306
+In-the-Wild,Trained on clean audio,C1,63.64,"[62.75, 64.51]",1.0,0.31
+In-the-Wild,Trained on phone audio,RAW,54.63,"[53.82, 55.54]",1.0,0.445
+In-the-Wild,Trained on phone audio,P0,54.22,"[53.34, 55.09]",1.0,0.448
+In-the-Wild,Trained on phone audio,B1,55.37,"[54.50, 56.23]",1.0,0.423
+In-the-Wild,Trained on phone audio,C1,50.75,"[49.86, 51.62]",1.0,0.482
